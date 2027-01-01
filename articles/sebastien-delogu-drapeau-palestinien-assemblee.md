@@ -1,7 +1,7 @@
 # Sébastien Delogu brandit un drapeau palestinien dans l'hémicycle
 
 - Date : 2024-05-28
-- Tags : Delogu, Israël
+- Tags : Delogu, Israël, Assemblée nationale
 
 Il a été exclu quinze jours de l'Assemblée, la sanction la plus lourde prévue par le règlement.
 

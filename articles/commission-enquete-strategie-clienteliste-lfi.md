@@ -1,7 +1,7 @@
 # Une commission d'enquête de l'Assemblée dénonce une « stratégie clientéliste » de LFI et la « proximité » de certains élus avec la mouvance islamiste
 
 - Date : 2025-12-17
-- Tags : islamisme, Rima Hassan, Thomas Portes
+- Tags : islamisme, Rima Hassan, Thomas Portes, Assemblée nationale
 
 Le rapport cite notamment Rima Hassan et Thomas Portes.
 

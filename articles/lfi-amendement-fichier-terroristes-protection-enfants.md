@@ -1,7 +1,7 @@
 # LFI dépose un amendement pour supprimer la consultation du fichier des auteurs d'infractions terroristes dans les contrôles liés à la protection de l'enfance
 
 - Date : 2026-06-27
-- Tags : terrorisme, Gabrielle Cathala, protection de l'enfance
+- Tags : terrorisme, Gabrielle Cathala, protection de l'enfance, Assemblée nationale
 
 Il concerne les personnes accueillant des enfants placés. LFI fait valoir qu'on peut y être inscrit dès la mise en examen. L'amendement a été rejeté en commission.
 
