@@ -1,7 +1,7 @@
 # Le jour du massacre du 7 octobre, le groupe LFI parle d'une « offensive armée de forces palestiniennes »
 
 - Date : 2023-10-07
-- Tags : terrorisme, Mathilde Panot, 7 octobre, apologie du terrorisme
+- Tags : terrorisme, Mathilde Panot, 7 octobre, apologie du terrorisme, islamisme, hamas
 
 La procédure pour apologie du terrorisme visant Mathilde Panot a été classée sans suite.
 

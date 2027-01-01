@@ -1,7 +1,7 @@
 # Danièle Obono répond « oui » quand on lui demande si le Hamas est un « mouvement de résistance »
 
 - Date : 2023-10-17
-- Tags : terrorisme, Danièle Obono, Hamas, 7 octobre
+- Tags : terrorisme, Danièle Obono, Hamas, 7 octobre, islamisme
 
 Le signalement à la justice la visant a été classé.
 

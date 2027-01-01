@@ -1,7 +1,7 @@
 # Mélenchon et Bompard dénoncent l'arrestation d'Andreas Malm, qui qualifie le 7 octobre d'« acte de libération »
 
 - Date : 2026-12-03
-- Tags : terrorisme, Mélenchon, Hamas, 7 octobre, Manuel Bompard
+- Tags : terrorisme, Mélenchon, Hamas, 7 octobre, Manuel Bompard, islamisme
 
 Andreas Malm, universitaire suédois, avait aussi parlé de « jubilation » après les attaques du 7 octobre et qualifie le Hamas de « résistance palestinienne ». Il a été expulsé vers la Suède le lendemain.
 

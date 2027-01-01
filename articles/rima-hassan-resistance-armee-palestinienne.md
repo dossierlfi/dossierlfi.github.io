@@ -1,7 +1,7 @@
 # Rima Hassan écrit que « tout franco palestinien doit pouvoir rejoindre la résistance armée palestinienne »
 
 - Date : 2024-12-18
-- Tags : terrorisme, Rima Hassan, Hamas
+- Tags : terrorisme, Rima Hassan, Hamas, islamisme
 
 ## Sources
 

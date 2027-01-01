@@ -1,7 +1,7 @@
 # La direction de LFI refuse de qualifier le Hamas de « terroriste » après le 7 octobre
 
 - Date : 2023-10-10
-- Tags : terrorisme, Hamas, 7 octobre
+- Tags : terrorisme, Hamas, 7 octobre, islamisme
 
 LFI avance une justification juridique que des juristes jugent fausse.
 
