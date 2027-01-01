@@ -1,7 +1,7 @@
 # Ersilia Soudais va soutenir Elias d'Imzalène pendant sa garde à vue
 
 - Date : 2024-09-25
-- Tags : islamisme, Ersilia Soudais, intifada, condamnation
+- Tags : islamisme, Ersilia Soudais, intifada, condamnation, antisémitisme
 
 Il avait appelé à « mener l'intifada dans Paris » en présence de députés LFI. Il a depuis été condamné à 5 mois de prison avec sursis, peine confirmée en appel.
 
