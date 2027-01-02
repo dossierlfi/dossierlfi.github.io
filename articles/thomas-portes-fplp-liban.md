@@ -1,9 +1,15 @@
 # Thomas Portes rencontre des dirigeants du FPLP au Liban et se recueille au « cimetière des martyrs »
 
 - Date : 2025-09-26
-- Tags : islamisme, Thomas Portes, FPLP
+- Tags : islamisme, Thomas Portes, FPLP, Liban
 
-Le FPLP est classé organisation terroriste par l'UE.
+Le FPLP est classé organisation terroriste par l'UE. Il était également en présence de Salah Hamouri, condamné pour complot visant à assassiner le grand-rabbin Ovadia Yosef.
+
+![](../images/portes-liban-ig.png)
+
+![](../images/portes-arafat.png)
+
+![](../images/portes-fplp.png)
 
 ## Sources
 
